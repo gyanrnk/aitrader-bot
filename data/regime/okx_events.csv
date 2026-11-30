@@ -1620,3 +1620,4 @@ ts,inst_id,event,old,new,funding_rate,sett_funding_rate,cap,floor,interval_h,pre
 2026-11-30T12:00:15+00:00,H100-USDT-SWAP,cap_release,True,False,-0.00219943,-0.00225411,0.01,-0.01,1.0,-0.01392927
 2026-11-30T12:18:37+00:00,RE-USDT-SWAP,pin_start,False,True,-0.01,-0.00454546,0.01,-0.01,4.0,-0.11333093
 2026-11-30T12:18:37+00:00,RE-USD_UM_XPERP-310620,pin_start,False,True,-0.01,-0.00413256,0.01,-0.01,4.0,-0.11219143
+2026-11-30T13:13:21+00:00,VANA-USDT-SWAP,pin_start,False,True,-0.01,5e-05,0.01,-0.01,4.0,-0.06017712
