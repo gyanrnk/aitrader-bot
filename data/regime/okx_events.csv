@@ -1653,3 +1653,4 @@ ts,inst_id,event,old,new,funding_rate,sett_funding_rate,cap,floor,interval_h,pre
 2026-12-04T08:29:18+00:00,STABLE-USDT-SWAP,cap_bind,False,True,2.5e-05,-0.01,0.01,-0.01,2.0,-0.0018971
 2026-12-04T08:29:18+00:00,SOPH-USD_UM_XPERP-310912,delisted,4.0,,0,,0,,0,0
 2026-12-04T08:29:18+00:00,SOPH-USDT-SWAP,delisted,4.0,,0,,0,,0,0
+2026-12-04T09:39:42+00:00,IBIT-USDT-SWAP,listed,,8.0,0.0,,0.01,-0.01,8.0,0.0
