@@ -1680,3 +1680,4 @@ ts,inst_id,event,old,new,funding_rate,sett_funding_rate,cap,floor,interval_h,pre
 2026-12-05T23:10:11+00:00,H100-USDT-SWAP,pin_end,True,False,-0.00822579,-0.00878108,0.01,-0.01,1.0,-0.00750184
 2026-12-06T02:40:54+00:00,H100-USDT-SWAP,pin_start,False,True,0.01,0.00552911,0.01,-0.01,1.0,0.09642626
 2026-12-06T03:02:03+00:00,H100-USDT-SWAP,cap_bind,False,True,0.01,0.01,0.01,-0.01,1.0,0.10001158
+2026-12-06T03:22:58+00:00,H100-USDT-SWAP,pin_end,True,False,0.00736084,0.01,0.01,-0.01,1.0,0.01085659
