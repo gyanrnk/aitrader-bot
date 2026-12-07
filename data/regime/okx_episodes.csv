@@ -16697,3 +16697,5 @@ ts,inst_id,ccy,interval_h,funding_rate,cap,floor,at_cap_live,at_cap_sett,borrowa
 2026-12-07T17:12:33+00:00,NG-USDT-SWAP,NG,8.0,-0.01,0.01,-0.01,True,True,False,,0.0,3.424,
 2026-12-07T17:32:58+00:00,H100-USDT-SWAP,H100,1.0,-0.01,0.01,-0.01,True,True,False,,0.0,2.9763,
 2026-12-07T17:32:58+00:00,NG-USDT-SWAP,NG,8.0,-0.01,0.01,-0.01,True,True,False,,0.0,3.42,
+2026-12-07T17:53:17+00:00,H100-USDT-SWAP,H100,1.0,-0.01,0.01,-0.01,True,True,False,,0.0,2.9909,
+2026-12-07T17:53:17+00:00,NG-USDT-SWAP,NG,8.0,-0.01,0.01,-0.01,True,True,False,,0.0,3.401,
