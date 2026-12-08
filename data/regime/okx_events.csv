@@ -1738,3 +1738,4 @@ ts,inst_id,event,old,new,funding_rate,sett_funding_rate,cap,floor,interval_h,pre
 2026-12-08T16:14:58+00:00,ZETA-USD_UM_XPERP-311212,escalate,4.0,2.0,0.01,0.01,0.01,-0.01,2.0,0.09646154
 2026-12-08T16:14:58+00:00,ZETA-USD_UM_XPERP-311212,cap_bind,False,True,0.01,0.01,0.01,-0.01,2.0,0.09646154
 2026-12-08T16:14:58+00:00,NG-USDT-SWAP,cap_bind,False,True,-0.01,-0.01,0.01,-0.01,8.0,-0.02289989
+2026-12-08T16:46:03+00:00,ZETA-USDT-SWAP,pin_start,False,True,0.01,-0.01,0.01,-0.01,2.0,0.06560123
