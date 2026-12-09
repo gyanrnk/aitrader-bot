@@ -1763,3 +1763,4 @@ ts,inst_id,event,old,new,funding_rate,sett_funding_rate,cap,floor,interval_h,pre
 2026-12-09T12:13:48+00:00,KAT-USDT-SWAP,escalate,4.0,2.0,-0.00904618,-0.00932642,0.01,-0.01,2.0,-0.03184045
 2026-12-09T12:13:48+00:00,NG-USDT-SWAP,pin_start,False,True,-0.01,-0.00566545,0.01,-0.01,8.0,-0.01102166
 2026-12-09T12:13:48+00:00,NG-USDT-SWAP,cap_release,True,False,-0.01,-0.00566545,0.01,-0.01,8.0,-0.01102166
+2026-12-09T12:55:10+00:00,H100-USDT-SWAP,pin_start,False,True,0.01,0.00677912,0.01,-0.01,1.0,0.08839898
