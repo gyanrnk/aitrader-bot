@@ -1802,3 +1802,4 @@ ts,inst_id,event,old,new,funding_rate,sett_funding_rate,cap,floor,interval_h,pre
 2026-12-11T09:34:33+00:00,AXIS-USDT-SWAP,escalate,4.0,2.0,-0.0015221,-0.0022174,0.01,-0.01,2.0,-0.00287663
 2026-12-11T10:17:25+00:00,BABY-USDT-SWAP,cap_release,True,False,-0.00576774,-0.00645185,0.01,-0.01,2.0,-0.0170588
 2026-12-11T10:17:25+00:00,H100-USDT-SWAP,cap_release,True,False,0.00051294,-0.00058873,0.01,-0.01,1.0,0.03537893
+2026-12-11T11:43:42+00:00,NG-USDT-SWAP,pin_start,False,True,-0.01,-0.00609383,0.01,-0.01,8.0,-0.01238881
