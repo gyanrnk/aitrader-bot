@@ -1834,3 +1834,4 @@ ts,inst_id,event,old,new,funding_rate,sett_funding_rate,cap,floor,interval_h,pre
 2026-12-14T01:11:16+00:00,H100-USDT-SWAP,cap_bind,False,True,0.01,0.01,0.01,-0.01,1.0,0.07795496
 2026-12-14T01:32:20+00:00,NES-USDT-SWAP,pin_end,True,False,-0.00889877,-0.01,0.01,-0.01,2.0,-0.01899827
 2026-12-14T01:32:20+00:00,NES-USD_UM_XPERP-310627,pin_end,True,False,-0.00758187,-0.01,0.01,-0.01,2.0,-0.01075581
+2026-12-14T01:53:26+00:00,H100-USDT-SWAP,pin_end,True,False,0.00882813,0.01,0.01,-0.01,1.0,0.06588737
