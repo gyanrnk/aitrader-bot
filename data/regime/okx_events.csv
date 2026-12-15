@@ -1859,3 +1859,4 @@ ts,inst_id,event,old,new,funding_rate,sett_funding_rate,cap,floor,interval_h,pre
 2026-12-15T08:10:34+00:00,EDEN-USDT-SWAP,cap_bind,False,True,-0.01,-0.01,0.01,-0.01,2.0,-0.12511471
 2026-12-15T10:17:24+00:00,MEME-USD_UM_XPERP-311212,pin_start,False,True,-0.01,-0.00908187,0.01,-0.01,2.0,-0.04320203
 2026-12-15T10:17:24+00:00,EDEN-USDT-SWAP,escalate,2.0,1.0,-0.01,-0.01,0.01,-0.01,1.0,-0.35518885
+2026-12-15T11:20:51+00:00,MEME-USD_UM_XPERP-311212,pin_end,True,False,-0.00902067,-0.00908187,0.01,-0.01,2.0,-0.03080873
