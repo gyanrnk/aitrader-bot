@@ -45267,3 +45267,7 @@ ts,coin,kraken,okx,bybit,spread_pct,short_on,long_on
 2026-12-16T06:20:51+00:00,ETH,17.84,4.1,nan,13.73,kraken,okx
 2026-12-16T06:20:51+00:00,SOL,13.45,9.53,nan,3.92,kraken,okx
 2026-12-16T06:20:51+00:00,XRP,-9.38,-1.78,nan,7.6,okx,kraken
+2026-12-16T06:36:29+00:00,BTC,-0.54,-2.32,nan,1.77,kraken,okx
+2026-12-16T06:36:29+00:00,ETH,17.95,4.27,nan,13.67,kraken,okx
+2026-12-16T06:36:29+00:00,SOL,13.47,9.04,nan,4.43,kraken,okx
+2026-12-16T06:36:29+00:00,XRP,-9.4,-1.79,nan,7.61,okx,kraken
