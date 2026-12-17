@@ -1,9 +1,9 @@
 {
-  "equity": 4447.965117344958,
+  "equity": 4446.309972444595,
   "weights": {
-    "BTCUSDT": 0.25,
-    "ETHUSDT": 0.25,
+    "SOLUSDT": 0.25,
     "XRPUSDT": 0.25,
-    "SOLUSDT": 0.0
+    "BTCUSDT": 0.25,
+    "ETHUSDT": 0.25
   }
 }
