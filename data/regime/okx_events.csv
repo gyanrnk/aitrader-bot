@@ -1932,3 +1932,5 @@ ts,inst_id,event,old,new,funding_rate,sett_funding_rate,cap,floor,interval_h,pre
 2026-12-18T22:00:39+00:00,O-USDT-SWAP,cap_bind,False,True,-0.01,-0.01,0.01,-0.01,1.0,-0.05936164
 2026-12-18T22:00:39+00:00,O-USD_UM_XPERP-310620,escalate,2.0,1.0,-0.01,-0.01,0.01,-0.01,1.0,-0.05713801
 2026-12-18T22:00:39+00:00,O-USD_UM_XPERP-310620,cap_bind,False,True,-0.01,-0.01,0.01,-0.01,1.0,-0.05713801
+2026-12-18T22:16:57+00:00,O-USDT-SWAP,pin_end,True,False,-0.00695337,-0.01,0.01,-0.01,1.0,-0.06242341
+2026-12-18T22:16:57+00:00,O-USD_UM_XPERP-310620,pin_end,True,False,-0.0068874,-0.01,0.01,-0.01,1.0,-0.06092613
