@@ -1910,3 +1910,4 @@ ts,inst_id,event,old,new,funding_rate,sett_funding_rate,cap,floor,interval_h,pre
 2026-12-18T08:04:02+00:00,CP-USDT-SWAP,pin_end,True,False,-0.00891117,-0.00921416,0.01,-0.01,4.0,0.0
 2026-12-18T08:04:02+00:00,CP-USD_UM_XPERP-310905,pin_end,True,False,-0.00845753,-0.00874877,0.01,-0.01,4.0,0.0
 2026-12-18T08:25:02+00:00,EGLD-USDT-SWAP,pin_start,False,True,-0.01,-0.00740184,0.01,-0.01,4.0,-0.03450681
+2026-12-18T10:31:33+00:00,O-USDT-SWAP,pin_start,False,True,-0.00991161,-0.00060681,0.01,-0.01,4.0,-0.01046462
