@@ -1959,3 +1959,5 @@ ts,inst_id,event,old,new,funding_rate,sett_funding_rate,cap,floor,interval_h,pre
 2026-12-19T20:12:27+00:00,BTW-USD_UM_XPERP-311024,cap_bind,False,True,-0.00871311,-0.01,0.01,-0.01,2.0,-0.0650673
 2026-12-19T20:33:53+00:00,BTW-USDT-SWAP,pin_start,False,True,-0.01,-0.01,0.01,-0.01,2.0,-0.06356932
 2026-12-19T20:33:53+00:00,BTW-USD_UM_XPERP-311024,pin_start,False,True,-0.01,-0.01,0.01,-0.01,2.0,-0.06346096
+2026-12-19T20:55:15+00:00,INIT-USDT-SWAP,pin_start,False,True,-0.01,0.00013679,0.01,-0.01,4.0,-0.09650994
+2026-12-19T20:55:15+00:00,BARD-USDT-SWAP,pin_start,False,True,-0.01,-0.00211667,0.01,-0.01,4.0,-0.09964367
