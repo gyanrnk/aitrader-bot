@@ -2012,3 +2012,4 @@ ts,inst_id,event,old,new,funding_rate,sett_funding_rate,cap,floor,interval_h,pre
 2026-12-21T14:03:51+00:00,BTW-USD_UM_XPERP-311024,cap_release,True,False,-0.00785573,-0.00821794,0.01,-0.01,2.0,-0.0191592
 2026-12-21T16:09:20+00:00,KAT-USDT-SWAP,escalate,4.0,2.0,-0.01,-0.01,0.01,-0.01,2.0,-0.02461353
 2026-12-21T16:09:20+00:00,KAT-USDT-SWAP,cap_bind,False,True,-0.01,-0.01,0.01,-0.01,2.0,-0.02461353
+2026-12-21T16:49:32+00:00,KAT-USDT-SWAP,pin_end,True,False,-0.00707658,-0.01,0.01,-0.01,2.0,-0.02003529
