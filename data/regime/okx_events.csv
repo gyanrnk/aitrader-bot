@@ -2040,3 +2040,4 @@ ts,inst_id,event,old,new,funding_rate,sett_funding_rate,cap,floor,interval_h,pre
 2026-12-22T18:05:46+00:00,INIT-USDT-SWAP,pin_start,False,True,-0.01,-0.01,0.01,-0.01,1.0,-0.15645113
 2026-12-22T18:05:46+00:00,INIT-USDT-SWAP,cap_bind,False,True,-0.01,-0.01,0.01,-0.01,1.0,-0.15645113
 2026-12-22T18:05:46+00:00,MEME-USD_UM_XPERP-311212,cap_release,True,False,-0.00352723,-0.00374586,0.01,-0.01,2.0,-0.00997506
+2026-12-22T19:43:37+00:00,INIT-USDT-SWAP,pin_end,True,False,-0.00989514,-0.01,0.01,-0.01,1.0,-0.07857535
