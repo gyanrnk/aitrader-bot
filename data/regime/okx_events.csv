@@ -2026,3 +2026,4 @@ ts,inst_id,event,old,new,funding_rate,sett_funding_rate,cap,floor,interval_h,pre
 2026-12-22T11:23:20+00:00,INIT-USDT-SWAP,cap_release,True,False,-0.01,-0.00101591,0.01,-0.01,2.0,-0.09747292
 2026-12-22T12:06:23+00:00,INIT-USDT-SWAP,escalate,2.0,1.0,-0.01,-0.01,0.01,-0.01,1.0,-0.06608212
 2026-12-22T12:06:23+00:00,INIT-USDT-SWAP,cap_bind,False,True,-0.01,-0.01,0.01,-0.01,1.0,-0.06608212
+2026-12-22T12:27:50+00:00,INIT-USDT-SWAP,pin_end,True,False,-0.00836718,-0.01,0.01,-0.01,1.0,-0.08040358
