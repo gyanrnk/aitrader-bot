@@ -2113,3 +2113,4 @@ ts,inst_id,event,old,new,funding_rate,sett_funding_rate,cap,floor,interval_h,pre
 2026-12-24T19:32:02+00:00,GALA-USD_UM_XPERP-310822,pin_start,False,True,-0.01,-9.656e-05,0.01,-0.01,8.0,-0.02079002
 2026-12-24T20:15:32+00:00,GALA-USDT-SWAP,pin_start,False,True,-0.01,-9.082e-05,0.01,-0.01,8.0,-0.00920832
 2026-12-24T20:59:07+00:00,GALA-USDT-SWAP,pin_end,True,False,-0.00989452,-9.082e-05,0.01,-0.01,8.0,-0.00344876
+2026-12-24T21:21:10+00:00,GALA-USDT-SWAP,pin_start,False,True,-0.01,-9.082e-05,0.01,-0.01,8.0,-0.01190583
