@@ -2146,3 +2146,4 @@ ts,inst_id,event,old,new,funding_rate,sett_funding_rate,cap,floor,interval_h,pre
 2026-12-26T03:54:52+00:00,WET-USDT-SWAP,pin_end,True,False,-0.00942132,5e-05,0.01,-0.01,4.0,-0.01551831
 2026-12-26T04:13:41+00:00,MOVE-USDT-SWAP,escalate,4.0,2.0,-0.01,-0.01,0.01,-0.01,2.0,-0.07800089
 2026-12-26T04:13:41+00:00,MOVE-USDT-SWAP,cap_bind,False,True,-0.01,-0.01,0.01,-0.01,2.0,-0.07800089
+2026-12-26T04:32:28+00:00,WET-USDT-SWAP,pin_start,False,True,-0.01,-0.00919715,0.01,-0.01,4.0,-0.03731031
