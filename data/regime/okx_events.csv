@@ -2210,3 +2210,4 @@ ts,inst_id,event,old,new,funding_rate,sett_funding_rate,cap,floor,interval_h,pre
 2026-12-27T16:13:37+00:00,NVD-USDT-SWAP,escalate,8.0,1.0,0.0,0.0,0.01,-0.01,1.0,0.0
 2026-12-27T16:13:37+00:00,SOXS-USDT-SWAP,escalate,8.0,1.0,0.0,0.0,0.01,-0.01,1.0,0.0005385
 2026-12-27T20:34:08+00:00,INIT-USDT-SWAP,pin_start,False,True,-0.01,-0.00628009,0.01,-0.01,1.0,-0.13634819
+2026-12-27T20:51:54+00:00,INIT-USDT-SWAP,pin_end,True,False,-0.00766282,-0.00628009,0.01,-0.01,1.0,-0.0520611
