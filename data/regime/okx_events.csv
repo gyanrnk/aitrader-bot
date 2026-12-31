@@ -2281,3 +2281,4 @@ ts,inst_id,event,old,new,funding_rate,sett_funding_rate,cap,floor,interval_h,pre
 2026-12-30T08:44:30+00:00,NG-USD_UM_XPERP-320102,listed,,8.0,0.0,,0.0,0.0,8.0,0.0
 2026-12-30T20:21:01+00:00,NES-USD_UM_XPERP-310627,de_escalate,1.0,4.0,5e-05,1.25e-05,0.01,-0.01,4.0,0.0
 2026-12-31T01:31:26+00:00,PROVE-USDT-SWAP,pin_start,False,True,-0.01,-0.00013786,0.01,-0.01,4.0,-0.10249812
+2026-12-31T03:24:22+00:00,BTW-USDT-SWAP,pin_start,False,True,-0.00998005,-0.00655249,0.01,-0.01,4.0,-0.02866383
