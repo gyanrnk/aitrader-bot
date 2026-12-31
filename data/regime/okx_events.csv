@@ -2289,3 +2289,4 @@ ts,inst_id,event,old,new,funding_rate,sett_funding_rate,cap,floor,interval_h,pre
 2026-12-31T04:02:15+00:00,BTW-USDT-SWAP,cap_bind,False,True,-0.00588803,-0.01,0.01,-0.01,2.0,-0.02423012
 2026-12-31T04:02:15+00:00,BTW-USD_UM_XPERP-311024,pin_start,False,True,-0.00991351,-0.00987814,0.01,-0.01,4.0,-0.0216947
 2026-12-31T04:21:20+00:00,PROVE-USDT-SWAP,pin_end,True,False,-0.00874746,-0.01,0.01,-0.01,2.0,-0.01298313
+2026-12-31T04:59:30+00:00,CNPY-USDT-SWAP,pin_start,False,True,-0.01,-0.00189421,0.01,-0.01,4.0,-0.17639397
