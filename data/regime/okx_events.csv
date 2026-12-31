@@ -2309,3 +2309,4 @@ ts,inst_id,event,old,new,funding_rate,sett_funding_rate,cap,floor,interval_h,pre
 2026-12-31T15:00:12+00:00,MINA-USDT-SWAP,pin_end,True,False,-0.00467584,-0.00861118,0.01,-0.01,4.0,-0.00920392
 2026-12-31T15:00:12+00:00,MINA-USD_UM_XPERP-310926,pin_end,True,False,-0.00494452,-0.00901905,0.01,-0.01,4.0,-0.00304573
 2026-12-31T21:59:08+00:00,OFC-USDT-SWAP,pin_start,False,True,-0.01,5e-05,0.01,-0.01,4.0,0.01885475
+2026-12-31T22:17:03+00:00,OFC-USDT-SWAP,pin_end,True,False,-0.00875299,5e-05,0.01,-0.01,4.0,0.01344617
