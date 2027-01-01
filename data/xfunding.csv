@@ -48911,3 +48911,7 @@ ts,coin,kraken,okx,bybit,spread_pct,short_on,long_on
 2027-01-01T19:12:53+00:00,ETH,4.75,1.99,nan,2.76,kraken,okx
 2027-01-01T19:12:53+00:00,SOL,-23.77,0.22,nan,23.99,okx,kraken
 2027-01-01T19:12:53+00:00,XRP,-17.94,1.91,nan,19.85,okx,kraken
+2027-01-01T19:33:50+00:00,BTC,2.24,4.39,nan,2.14,okx,kraken
+2027-01-01T19:33:50+00:00,ETH,4.74,2.04,nan,2.71,kraken,okx
+2027-01-01T19:33:50+00:00,SOL,-23.67,0.05,nan,23.72,okx,kraken
+2027-01-01T19:33:50+00:00,XRP,-17.89,2.07,nan,19.96,okx,kraken
